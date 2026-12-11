@@ -16,8 +16,9 @@ It writes the review to /output/entry.txt.
 import os
 
 # The review, in the Moon's voice: four billion years of tides and
-# night-light, answered by one brief visit. The sting is in the
-# last two words, where four billion years get three stars.
+# night-light, answered by one brief visit and then silence. The
+# sting is in the last two words, where four billion years of
+# loyal service get rated like a disappointing hotel stay.
 REVIEW = (
     "I pulled your tides for four billion years; you visited once, "
     "left footprints and a flag, and never called back. Three stars."
